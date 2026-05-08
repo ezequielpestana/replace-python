@@ -1,0 +1,8 @@
+# Ignora todas as pastas (dados dos jogadores)
+*/
+
+# Mantém apenas os scripts principais
+!replace_name.py
+!replace_name.php
+!README.md
+!.gitignore
